@@ -1,0 +1,27 @@
+###############################################
+#  Alan IF Documentation Wiki                 #
+#  https://github.com/alan-if/alan-docs/wiki  #
+###############################################
+
+# Misc ignore patterns that are useful to the Wiki maintainers,
+# who can edit the Wiki locally and publish changes via Git.
+
+## TMP Work Files
+#################
+___*.*
+
+# Links and URLs:
+*.lnk
+*.url
+
+# Local HTML previews:
+*.htm
+*.html
+
+## Apps Local Settings & Temp Files
+###################################
+
+# Chrome's debug logs for local HTML pages:
+debug.log
+
+# EOF #

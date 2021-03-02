@@ -1,0 +1,88 @@
+###############################################
+#  Alan IF Documentation Wiki                 #
+#  https://github.com/alan-if/alan-docs/wiki  #
+###############################################
+
+* text=auto
+
+## Alan Files
+#############
+*.a3c      binary
+*.a3r      binary
+*.alan     text
+*.i        text
+*.ifid     text
+*.sav      binary
+
+
+## Game Scripts & Logs
+######################
+*.log      text
+*.a3log    text
+*.a3sol    text
+
+
+## Alan IDE Files
+#################
+.project   text
+
+
+## Repository Configuration
+###########################
+.editorconfig    text eol=lf
+.gitlab-ci.yml   text eol=lf
+.travis.yml      text eol=lf
+.gitattributes   text eol=lf
+.gitconfig       text eol=lf
+.gitignore       text eol=lf
+.gitmodules      text eol=lf
+
+
+## Documentation Files
+######################
+*.adoc         text
+*.asciidoc     text
+*.docx         binary
+*.markdown     text
+*.md           text
+*.odt          binary
+*.pdf          binary
+*.txt          text
+LICENSE        text
+
+
+## Shell Scripts
+################
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.sh    text eol=lf
+*.ps1   text eol=crlf
+
+
+## Image & Graphics Files
+#########################
+*.ai     binary
+*.bmp    binary
+*.eps    binary
+*.gif    binary
+*.icns   binary
+*.ico    binary
+*.jng    binary
+*.jp2    binary
+*.jpeg   binary
+*.jpg    binary
+*.jpx    binary
+*.jxr    binary
+*.pdf    binary
+*.pdn    binary
+*.png    binary
+*.psb    binary
+*.psd    binary
+*.svg    binary
+*.svgz   binary
+*.tif    binary
+*.tiff   binary
+*.wbmp   binary
+*.webp   binary
+
+# EOF #
