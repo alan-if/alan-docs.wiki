@@ -8,7 +8,17 @@ v1, 2020-10-04
 :lang: en
 // TOC Settings:
 :toclevels: 5
+// GitLab setting to show TOC after Preamble
+:toc: macro
+// TOC ... HTML Backend Hack to show TOC on the Left
+ifdef::backend-html5[]
 :toc: left
+endif::[]
+// TOC ... GitHub Hack to show TOC after Preamble (required)
+ifdef::env-github[]
+:toc: macro
+endif::[]
+// Sections Numbering:
 :sectnums!:
 // Cross References:
 :idprefix:
@@ -21,6 +31,14 @@ v1, 2020-10-04
 :linkattrs: true
 :reproducible: true
 :sectanchors:
+// GitHub Settings for Admonitions Icons:
+ifdef::env-github[]
+:caution-caption: :fire:
+:important-caption: :heavy_exclamation_mark:
+:note-caption: :information_source:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
 // Paths:
 :imagesdir: ./
 
@@ -36,6 +54,19 @@ image:{DiaBadge}[Dia v{DiaVer},title="Dia v{DiaVer} required"]
 This Wiki page presents Dia, the open source diagram editor used to create nice SVG diagrams for the Alan-Docs repository and other Alan related projects.
 
 We'll also present some tips and tricks to make the most of Dia, and discuss some issues which force us to use a specific version of Dia in our toolchain (Dia v{DiaVer}).
+
+// >>> GitLab/GitHub hacks to ensure TOC is shown after Preamble: >>>>>>>>>>>>>>
+ifndef::backend-html5[]
+'''
+toc::[]
+'''
+endif::[]
+ifdef::env-github[]
+'''
+toc::[]
+'''
+endif::[]
+// <<< GitHub/GitLab hacks <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 
 == About Dia
