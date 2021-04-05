@@ -85,4 +85,8 @@ LICENSE        text
 *.wbmp   binary
 *.webp   binary
 
+## Dia Diagrams
+###############
+*.dia    binary
+
 # EOF #

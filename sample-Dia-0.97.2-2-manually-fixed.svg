@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="4cm" height="4cm" viewBox="-1 -1 80 76" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect style="fill: none; fill-opacity:0; stroke-width: 2.35099e-037; stroke: #000000" x="0" y="0" width="80" height="76"/>
+  <g>
+    <rect style="fill: #d2f2ce" x="14" y="8" width="52" height="58.9778"/>
+    <path style="fill: #d2f2ce" d="M 14,8 A 6,6 0 0 0 8,14 L 14,14 z"/>
+    <path style="fill: #d2f2ce" d="M 72,14 A 6,6 0 0 0 66,8 L 66,14 z"/>
+    <rect style="fill: #d2f2ce" x="8" y="14" width="64" height="46.9778"/>
+    <path style="fill: #d2f2ce" d="M 8,60.9778 A 6,6 0 0 0 14,66.9778 L 14,60.9778 z"/>
+    <path style="fill: #d2f2ce" d="M 66,66.9778 A 6,6 0 0 0 72,60.9778 L 66,60.9778 z"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="14" y1="8" x2="66" y2="8"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="14" y1="66.9778" x2="66" y2="66.9778"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 14,8 A 6,6 0 0 0 8,14"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 72,14 A 6,6 0 0 0 66,8"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="8" y1="14" x2="8" y2="60.9778"/>
+    <line style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" x1="72" y1="14" x2="72" y2="60.9778"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 8,60.9778 A 6,6 0 0 0 14,66.9778"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 1; stroke: #000000" d="M 66,66.9778 A 6,6 0 0 0 72,60.9778"/>
+    <text font-size="19.1911" style="fill: #000000;text-anchor:middle;font-family:Inconsolata;font-style:normal;font-weight:normal" x="40" y="30">
+      <tspan x="40" y="30">XXX</tspan><tspan x="40" y="53.9889">XXXX</tspan>
+    </text>
+  </g>
+</svg>

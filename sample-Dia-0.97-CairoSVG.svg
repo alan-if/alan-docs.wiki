@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80pt" height="76pt" viewBox="0 0 80 76" version="1.1">
+<defs>
+<g>
+<symbol overflow="visible" id="glyph0-0">
+<path style="stroke:none;" d=""/>
+</symbol>
+<symbol overflow="visible" id="glyph0-1">
+<path style="stroke:none;" d="M 7.277344 -11.96875 L 8.621094 -11.96875 L 5.589844 -6.117188 L 8.984375 0 L 7.46875 0 L 4.824219 -4.738281 L 2.253906 0 L 0.796875 0 L 4.054688 -6.097656 L 0.851563 -11.96875 L 2.292969 -11.96875 L 4.804688 -7.421875 Z M 7.277344 -11.96875 "/>
+</symbol>
+</g>
+</defs>
+<g id="surface0">
+<path style="fill-rule:nonzero;fill:rgb(100%,100%,100%);fill-opacity:1;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M -0 -0 L 4 -0 L 4 3.8 L -0 3.8 Z M -0 -0 " transform="matrix(20,0,0,20,0,0)"/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 14 8 L 66 8 L 66 66.976563 L 14 66.976563 Z M 14 8 "/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 14 14 L 14 8 L 14 8 C 10.6875 8 8 10.6875 8 14 L 14 14 Z M 14 14 "/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 66 14 L 72 14 L 72 14 C 72 10.6875 69.3125 8 66 8 L 66 14 Z M 66 14 "/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 8 14 L 72 14 L 72 60.976563 L 8 60.976563 Z M 8 14 "/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 14 60.976563 L 8 60.976563 L 8 60.976563 C 8 64.292969 10.6875 66.976563 14 66.976563 L 14 60.976563 Z M 14 60.976563 "/>
+<path style=" stroke:none;fill-rule:evenodd;fill:rgb(82.352942%,94.901961%,80.784315%);fill-opacity:1;" d="M 66 60.976563 L 66 66.976563 L 66 66.976563 C 69.3125 66.976563 72 64.292969 72 60.976563 L 66 60.976563 Z M 66 60.976563 "/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 0.7 0.4 L 3.3 0.4 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 0.7 3.348828 L 3.3 3.348828 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 0.7 0.4 L 0.7 0.4 C 0.534375 0.4 0.4 0.534375 0.4 0.7 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 3.6 0.7 L 3.6 0.7 C 3.6 0.534375 3.465625 0.4 3.3 0.4 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 0.4 0.7 L 0.4 3.048828 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 3.6 0.7 L 3.6 3.048828 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 0.4 3.048828 L 0.4 3.048828 C 0.4 3.214648 0.534375 3.348828 0.7 3.348828 " transform="matrix(20,0,0,20,0,0)"/>
+<path style="fill:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:10;" d="M 3.3 3.348828 L 3.3 3.348828 C 3.465625 3.348828 3.6 3.214648 3.6 3.048828 " transform="matrix(20,0,0,20,0,0)"/>
+<g style="fill:rgb(0%,0%,0%);fill-opacity:1;">
+  <use xlink:href="#glyph0-1" x="25.625" y="30"/>
+  <use xlink:href="#glyph0-1" x="35.214844" y="30"/>
+  <use xlink:href="#glyph0-1" x="44.804688" y="30"/>
+</g>
+<g style="fill:rgb(0%,0%,0%);fill-opacity:1;">
+  <use xlink:href="#glyph0-1" x="20.820313" y="53.988281"/>
+  <use xlink:href="#glyph0-1" x="30.410156" y="53.988281"/>
+  <use xlink:href="#glyph0-1" x="40" y="53.988281"/>
+  <use xlink:href="#glyph0-1" x="49.589844" y="53.988281"/>
+</g>
+</g>
+</svg>
